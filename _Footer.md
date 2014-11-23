@@ -1,0 +1,1 @@
+More Information at [Freifunk Dresden](http://www.freifunk-dresden.de)
