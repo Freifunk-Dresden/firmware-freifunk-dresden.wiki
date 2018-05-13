@@ -10,4 +10,4 @@ To built the firmware follow next steps:
 The built process creates a `workdir` directory with all generated files.<br> 
 The final firmware can be found in `workdir/$VER/builtroot/bin/targets`
 
-For more information please visit wiki.freifunk-dresden.de
+For more information please visit [wiki.freifunk-dresden.de](https://wiki.freifunk-dresden.de/)
